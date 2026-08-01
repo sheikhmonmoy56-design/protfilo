@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+  <meta name="description" content="Modern, elegant dark-themed personal portfolio showcasing bio, current status, gallery, and life goals.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Ambient Glowing Background Mesh -->
+  <div class="bg-ambient">
+    <div class="aura-blob aura-1"></div>
+    <div class="aura-blob aura-2"></div>
+    <div class="aura-blob aura-3"></div>
+  </div>
+
+  <!-- NAVIGATION BAR -->
+  <nav class="navbar">
+    <a href="#hero" class="nav-brand">
+      <span class="brand-dot"></span>
+      <span id="nav-name-display">Sheikh Sultan Mahdit</span>
+    </a>
+    
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#status" class="nav-link">Status</a></li>
+      <li><a href="#goals" class="nav-link">Life Goals</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header class="section hero-section" id="hero">
+    <div class="container hero-content">
+      <!-- Profile Avatar -->
+      <div class="avatar-wrapper">
+        <div class="avatar-img-container">
+          <img id="hero-avatar-img" src="./assets/images/avatar.png" alt="Profile Picture" class="avatar-img">
+        </div>
+        <div class="avatar-badge" id="hero-badge">
+          <span class="pulse-dot"></span>
+          <span id="hero-badge-text">Available for Collaboration</span>
+        </div>
+      </div>
+
+      <!-- Hero Name & Tagline -->
+      <h1 class="hero-name gradient-text" id="hero-name">Sheikh Sultan Mahdit</h1>
+      <p class="hero-tagline" id="hero-tagline">Digital Craftsman • Visionary Explorer • Creative Innovator</p>
+
+      <!-- Social Media Icons (Facebook, Instagram & others) -->
+      <div class="hero-socials">
+        <a id="hero-whatsapp-link" href="https://wa.me/8801349953611" target="_blank" class="btn-icon whatsapp" aria-label="WhatsApp Contact">
+          <img src="./assets/images/whatsapp-logo.svg" alt="WhatsApp Logo" class="brand-custom-icon">
+        </a>
+        <a id="hero-facebook-link" href="https://www.facebook.com/share/14mhkKKoVKe/" target="_blank" class="btn-icon facebook" aria-label="Facebook Profile">
+          <img src="./assets/images/facebook-logo.png" alt="Facebook Logo" class="brand-custom-icon">
+        </a>
+        <a id="hero-instagram-link" href="https://www.instagram.com/_sultan_69_x?igsh=MWlnYTFjcjlhdzRxdA==" target="_blank" class="btn-icon instagram" aria-label="Instagram Profile">
+          <img src="./assets/images/instagram-logo.png" alt="Instagram Logo" class="brand-custom-icon">
+        </a>
+      </div>
+
+      <!-- Quick Action Buttons -->
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">
+          <i data-lucide="send"></i> Get In Touch
+        </a>
+        <a href="#gallery" class="btn btn-secondary">
+          <i data-lucide="image"></i> View Gallery
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MY STATUS SECTION -->
+  <section class="section" id="status">
+    <div class="container">
+      <div class="section-tag">
+        <i data-lucide="radio"></i> Current Vibe & Mindset
+      </div>
+      <h2 class="section-title">My Status</h2>
+      <p class="section-subtitle">Real-time snapshot of what I'm currently pondering, building, or experiencing.</p>
+
+      <div class="glass-card status-card">
+        <div class="status-header">
+          <div class="status-tag">
+            <i data-lucide="quote"></i> Active Mindset Quote
+          </div>
+          <div class="status-time" id="status-time">Updated recently</div>
+        </div>
+
+        <blockquote class="status-quote" id="status-quote-text">
+          "Dreaming big, building daily, and embracing every milestone along the journey."
+        </blockquote>
+
+        <div class="status-mood-pill" id="status-mood-pill">
+          <i data-lucide="sparkles"></i> <span id="status-mood-text">🚀 Building & Innovating</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME SECTION -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-tag">
+        <i data-lucide="user"></i> Background & Philosophy
+      </div>
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">Learn more about my background, core values, and what drives my creativity.</p>
+
+      <div class="about-grid">
+        <!-- Main Story & Bio Card -->
+        <div class="glass-card about-bio-card">
+          <h3 class="about-headline gradient-text" id="about-headline">
+            Hello! I am a passionate creator focused on crafting meaningful experiences.
+          </h3>
+          <p class="about-text" id="about-bio-1">
+            I specialize in bringing ambitious ideas to life at the intersection of design, technology, and art. Guided by curiosity and driven by continuous learning, I love building projects that inspire others and solve real-world problems.
+          </p>
+          <p class="about-text" id="about-bio-2">
+            When I'm not in front of a screen, you'll find me exploring scenic nature trails, capturing moments through lens photography, reading philosophy, or experimenting with new creative skills.
+          </p>
+
+          <div>
+            <h4 style="font-size: 0.95rem; margin-bottom: 10px; color: var(--text-muted);">Passions & Expertise</h4>
+            <div class="skills-container" id="about-skills-container">
+              <!-- Dynamically populated skills pills -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Highlight Cards -->
+        <div class="about-highlights-grid" id="about-highlights-container">
+          <!-- Dynamically populated highlight cards -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MY LIFE GOAL SECTION -->
+  <section class="section" id="goals">
+    <div class="container">
+      <div class="section-tag">
+        <i data-lucide="target"></i> Future Vision
+      </div>
+      <h2 class="section-title">My Life Goal</h2>
+      <p class="section-subtitle" id="goals-subtitle">My core vision, lifelong ambitions, and key future milestones.</p>
+
+      <div class="glass-card life-goals-card">
+        <div class="goals-banner">
+          <h3 class="section-title gradient-text" id="goals-title" style="font-size: 1.8rem;">
+            Dream Big, Plan Boldly, Execute Constantly
+          </h3>
+          <div class="vision-box" id="goals-vision-statement">
+            My ultimate goal is to build an independent creative studio, travel the world to document diverse human experiences, and empower the next generation of creators.
+          </div>
+        </div>
+
+        <div class="milestones-grid" id="goals-milestones-container">
+          <!-- Dynamically populated milestones -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY SECTION -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-tag">
+        <i data-lucide="camera"></i> Visual Moments
+      </div>
+      <h2 class="section-title">Photo Gallery</h2>
+      <p class="section-subtitle">A collection of photographs capturing life, creative workspaces, and travel adventures.</p>
+
+      <div class="gallery-grid" id="gallery-grid-container">
+        <!-- Dynamically populated gallery images -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL MEDIA & CONTACT SECTION -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="glass-card contact-card">
+        <div class="section-tag">
+          <i data-lucide="message-square"></i> Get Connected
+        </div>
+        <h2 class="section-title gradient-text" id="contact-title">Let's Connect & Collaborate</h2>
+        <p class="section-subtitle" id="contact-subtitle" style="margin-bottom: 24px;">
+          Have a project in mind, want to exchange ideas, or just say hi? Follow my channels or reach out directly!
+        </p>
+
+        <!-- Social Media Cards -->
+        <div class="social-cards-grid">
+          <a id="card-whatsapp-link" href="https://wa.me/8801349953611" target="_blank" class="social-card whatsapp">
+            <div class="social-icon-wrapper">
+              <img src="./assets/images/whatsapp-logo.svg" alt="WhatsApp Logo" class="brand-custom-icon">
+            </div>
+            <div>
+              <div class="social-name">WhatsApp</div>
+              <div class="social-sub" id="card-whatsapp-sub">01349953611</div>
+            </div>
+          </a>
+
+          <a id="card-facebook-link" href="https://www.facebook.com/share/14mhkKKoVKe/" target="_blank" class="social-card facebook">
+            <div class="social-icon-wrapper">
+              <img src="./assets/images/facebook-logo.png" alt="Facebook Logo" class="brand-custom-icon">
+            </div>
+            <div>
+              <div class="social-name">Facebook</div>
+              <div class="social-sub" id="card-facebook-sub">facebook.com/share/14mhkKKoVKe/</div>
+            </div>
+          </a>
+
+          <a id="card-instagram-link" href="https://www.instagram.com/_sultan_69_x?igsh=MWlnYTFjcjlhdzRxdA==" target="_blank" class="social-card instagram">
+            <div class="social-icon-wrapper">
+              <img src="./assets/images/instagram-logo.png" alt="Instagram Logo" class="brand-custom-icon">
+            </div>
+            <div>
+              <div class="social-name">Instagram</div>
+              <div class="social-sub" id="card-instagram-sub">@_sultan_69_x</div>
+            </div>
+          </a>
+        </div>
+
+        <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-top: 10px;">
+          <a id="contact-email-btn" href="mailto:alex.vance@example.com" class="btn btn-primary">
+            <i data-lucide="mail"></i> Send Email
+          </a>
+          <button id="open-editor-btn" class="btn btn-secondary">
+            <i data-lucide="sliders"></i> Edit Portfolio Info
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p id="footer-text">© 2026 Alex Vance. Designed with precision, glassmorphism aesthetics, and passion.</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL FOR GALLERY -->
+  <div class="lightbox-modal" id="lightbox-modal">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="lightbox-img-wrapper">
+        <img id="lightbox-img" src="" alt="Full view image">
+      </div>
+      <div class="lightbox-details">
+        <h4 class="lightbox-title" id="lightbox-title">Image Title</h4>
+        <p class="lightbox-desc" id="lightbox-desc">Image caption details</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIVE CUSTOMIZE DRAWER / EASY EDIT MODAL -->
+  <button class="customize-trigger-btn" id="floating-customize-btn">
+    <i data-lucide="sliders"></i> Customize Site
+  </button>
+
+  <div class="editor-drawer" id="editor-drawer">
+    <div class="editor-header">
+      <h3 style="font-size: 1.1rem; display: flex; align-items: center; gap: 8px;">
+        <i data-lucide="edit-3" style="color: var(--accent-purple);"></i> Edit Portfolio Info
+      </h3>
+      <button class="btn-icon" id="editor-close-btn" style="width: 32px; height: 32px;" aria-label="Close Editor">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+
+    <div class="editor-body">
+      <p style="font-size: 0.85rem; color: var(--text-muted);">
+        Edit content below in real time. Changes auto-save to browser storage! You can also edit <code>config.js</code> directly.
+      </p>
+
+      <div class="form-group">
+        <label for="edit-name">Full Name</label>
+        <input type="text" id="edit-name" class="form-control" placeholder="[Your Name]">
+      </div>
+
+      <div class="form-group">
+        <label for="edit-tagline">Personal Tagline</label>
+        <input type="text" id="edit-tagline" class="form-control" placeholder="[Short Tagline]">
+      </div>
+
+      <div class="form-group">
+        <label for="edit-facebook">Facebook Link</label>
+        <input type="url" id="edit-facebook" class="form-control" placeholder="[Your Facebook Link]">
+      </div>
+
+      <div class="form-group">
+        <label for="edit-instagram">Instagram Link</label>
+        <input type="url" id="edit-instagram" class="form-control" placeholder="[Your Instagram Link]">
+      </div>
+
+      <div class="form-group">
+        <label for="edit-status-quote">Current Status / Quote</label>
+        <textarea id="edit-status-quote" class="form-control" placeholder="[Your Current Status]"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="edit-status-mood">Current Mood / Activity</label>
+        <input type="text" id="edit-status-mood" class="form-control" placeholder="[Current Mood]">
+      </div>
+
+      <div class="form-group">
+        <label for="edit-about-bio">About Me (Bio)</label>
+        <textarea id="edit-about-bio" class="form-control" style="min-height: 100px;" placeholder="[Write About Yourself]"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="edit-life-goal">Life Goal & Vision</label>
+        <textarea id="edit-life-goal" class="form-control" style="min-height: 100px;" placeholder="[Write Your Life Goal]"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="edit-avatar">Profile Image URL</label>
+        <input type="text" id="edit-avatar" class="form-control" placeholder="./assets/images/avatar.png">
+      </div>
+    </div>
+
+    <div class="editor-footer">
+      <button class="btn btn-primary" id="editor-save-btn" style="flex: 1;">
+        <i data-lucide="check"></i> Apply & Save
+      </button>
+      <button class="btn btn-secondary" id="editor-reset-btn" style="flex: 1;">
+        <i data-lucide="rotate-ccw"></i> Reset Config
+      </button>
+    </div>
+  </div>
+
+  <!-- JavaScript Scripts -->
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
